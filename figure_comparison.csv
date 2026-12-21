@@ -1,0 +1,7 @@
+figure,series,plotted,file_values,agree,of,tolerance,note
+6,"Traditional_ISQ, supplement as published (implant 1 = 46.36)",15 bars,100,4,15,bar height read to +-0.4 count,15-bin histogram recomputed from the values
+6,"Traditional_ISQ, implant 1 = generator value 60.05",15 bars,100,15,15,bar height read to +-0.4 count,15-bin histogram recomputed from the values
+6,"Deep_Learning_ISQ, supplement (all 100 reproduced)",15 bars,100,15,15,bar height read to +-0.4 count,15-bin histogram recomputed from the values
+7,Initial Noise Level,99 markers located,100,99,100,+-0.5 noise units,"100*u, seed 42 draws 0-99; median reading - value -0.07, max |diff| 0.30"
+7,Noise After Reduction,95 markers located,100,95,100,+-0.5 noise units,"0.15 * (100*u); median reading - value -0.10, max |diff| 0.42"
+8,Actual Resonance Frequency,100 dots,100,99,100,dot pixels cover >=80% of a 7-px-radius disc (+-20 Hz) at the value,"1000+4000*u, seed 42 draws 269-368; control 150 Hz away: 11 of 100"
